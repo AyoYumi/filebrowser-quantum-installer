@@ -40,13 +40,13 @@ This installer handles that workflow interactively in under a minute:
 Navigate to the folder you want to expose (or any directory if you plan to type a custom path) and run:
 
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/YOUR_USERNAME/filebrowser-quantum-installer/main/install-filebrowser.sh](https://raw.githubusercontent.com/YOUR_USERNAME/filebrowser-quantum-installer/main/install-filebrowser.sh) | sudo bash
+curl -fsSL [https://raw.githubusercontent.com/AyoYumi/filebrowser-quantum-installer/main/install-filebrowser.sh](https://raw.githubusercontent.com/AyoYumi/filebrowser-quantum-installer/main/install-filebrowser.sh) | sudo bash
 ```
 
 ### Option 2: Clone and Run Locally
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/filebrowser-quantum-installer.git](https://github.com/YOUR_USERNAME/filebrowser-quantum-installer.git)
+git clone [https://github.com/AyoYumi/filebrowser-quantum-installer.git](https://github.com/AyoYumi/filebrowser-quantum-installer.git)
 cd filebrowser-quantum-installer
 chmod +x install-filebrowser.sh
 sudo ./install-filebrowser.sh
