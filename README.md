@@ -1,4 +1,13 @@
-# FileBrowser Quantum Interactive Installer (Ubuntu / Debian)
+<div align="center">
+
+  <img width="150" alt="FileBrowser Quantum logo" src="https://github.com/user-attachments/assets/c40b22c9-33da-47b7-bc4c-ce69bb5cc174">
+  <h3>FileBrowser Quantum Interactive Installer</h3>
+  The best free self-hosted web-based file manager.
+  <br/><br/>
+  <img width="600" alt="FileBrowser Quantum file listing in dark mode" src="https://filebrowserquantum.com/images/generated/listing/view-mode-normal-dark.jpg">
+</div>
+
+# About
 
 An interactive Bash script that automates installing and configuring **[FileBrowser Quantum](https://github.com/gtsteffaniak/filebrowser)** (`gtsteffaniak/filebrowser`) as a `systemd` service on Ubuntu and Debian servers (`amd64` and `arm64`), exposed behind an HTTPS reverse proxy under `/filebrowser` (or a custom subpath).
 
